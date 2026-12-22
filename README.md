@@ -28,9 +28,8 @@
 <p align="center">𓆩♱𓆪</p>
 
 <p align="center">
-  Not actively looking for friends, im just here to be a part of the landscape, spectate and hang out with people that im close with. <br>
-  Public chat and whispers off. If you have anything to say to me feel free to sign my ata. Responses might be delayed.<br>
-  I like signing strawpages when im bored, I sign every drawing that I submit so that you know its from me. <br> 
+  w2i!! Responses might be slow since im usually busy. Please talk to me if we share interests, or ask me about my oddities collection, I love talking about it :). <br>
+  Im always up to play deadlock, dont starve together or outlast trials. Dont be afraid to hmu, pls im so fucking bored.<br>
   Feel free to c+h if im alone. When im with friends id rather be left just with them.
 </p>
 
@@ -49,7 +48,7 @@
 <br>
 
 <p align="center">
-  Im an artist, taxidermy collector, late 60's/early 70's fashion & music enthusiast. Really into rdr1/2 and deadlock now, but my other interests include: Don't Starve Together, Batman Arkham, Gotham, Lupin the IIIrd and Transformers. <br>
+  Im an artist, taxidermy/oddities collector, a huge late 60's and 70's fashion & music enthusiast. Really into rdr and deadlock now, my other interests can be found on passportdex if youre curious. <br>
  
 </p>
 
