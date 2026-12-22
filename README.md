@@ -29,7 +29,7 @@
 
 <p align="center">
   w2i!! Responses might be slow since im usually busy. Please talk to me if we share interests, or ask me about my oddities collection, I love talking about it :). <br>
-  Im always up to play deadlock, dont starve together or outlast trials. Dont be afraid to hmu, pls im so fucking bored.<br>
+  Im always up to play deadlock, dont starve together or outlast trials. Dont be afraid to hmu, pls im so fucking bored. I'll also gladly take any vampire media recommendations on my atabook.<br>
   Feel free to c+h if im alone. When im with friends id rather be left just with them.
 </p>
 
